@@ -1,0 +1,219 @@
+.nav-elements a{
+        text-decoration: none;
+        color: black;
+        font-size: 18px;
+    }
+
+    .nav-elements a:hover{
+        color: green;
+    }
+
+     @media(max-width:991px){
+
+            .nav-elements{
+                text-align: center;
+                margin-top: 20px;
+            }
+
+            .nav-elements a{
+                display: block;
+                margin: 10px 0;
+            }
+
+            .icons{
+                text-align: center;
+                margin-top: 15px;
+            }
+
+        }
+
+
+.carousel-caption{
+    
+    top: 20%;
+  
+    text-align: left;
+}
+
+
+.food-card{
+        position: relative;
+        overflow: hidden;
+        border-radius: 25px;
+        margin-bottom: 30px;
+    }
+
+    .food-card img{
+        width: 100%;
+        height: 350px;
+        object-fit: cover;
+        
+    }
+
+    .food-card::before{
+        
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background: rgba(0,0,0,0.4);
+        top: 0;
+        left: 0;
+    }
+
+    .food-card h2{
+        position: absolute;
+        top: 40%;
+        left: 30%;
+       
+        color: white;
+        font-size: 45px;
+        font-weight: bold;
+        z-index: 1;
+    }
+
+
+    @media(max-width:992px){
+
+    .testimonial-section .col-md-5{
+        margin-left: 0 !important;
+        max-width: 100%;
+        flex: 0 0 100%;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .testimonial-section h1{
+        font-size: 30px;
+    }
+
+    .testimonial-section p{
+        font-size: 16px;
+        padding: 0 20px;
+    }
+
+    .testimonial-section .carousel-item{
+        padding: 30px 10px;
+    }
+
+}
+
+
+@media(max-width:768px){
+
+    .testemonial-box{
+        height:300px;
+        width:100%;
+
+    }
+
+}
+
+
+.footer-section{
+    background: #031b12;
+    padding: 70px 40px;
+}
+
+/* Left Links */
+
+.footer-links{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.footer-links a{
+    color: #b7d8c8;
+    text-decoration: none;
+    margin-bottom: 18px;
+    font-size: 15px;
+}
+
+.footer-links a:hover{
+    color: #00ff99;
+}
+
+
+
+.footer-logo img{
+    margin-top:30px;
+    width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer-logo p{
+    color: #8ab39f;
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.social-icons{
+    margin-top: 25px;
+}
+
+.social-icons i{
+    color: #00ff99;
+    font-size: 20px;
+    margin: 0 12px;
+    cursor: pointer;
+}
+
+/* Right Content */
+
+.footer-offer h2{
+    color: #00ff99;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.footer-offer p{
+    color: white;
+    font-size: 15px;
+    line-height: 40px;
+}
+
+.footer-offer h3{
+    color: #00ff99;
+    font-size: 25px;
+    margin-top: 30px;
+}
+
+.payment-icons{
+    margin-top: 25px;
+}
+
+.payment-icons img{
+    width: 60px;
+    margin-left: 10px;
+}
+
+@media(max-width:768px){
+
+    .about-area{
+    display: flex;
+    flex-direction: column;
+    }
+    .about-area .about-box{
+
+        width: 70%;
+        display: flex;
+        flex-direction: column;
+    }
+
+    .about-box h5{
+         font-family:20px;
+    }
+
+    .about-box img{
+        width:300px;
+        height:400px;
+
+    }
+}
+
+
+
+
+
